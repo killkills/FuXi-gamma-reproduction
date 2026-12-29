@@ -24,7 +24,7 @@
 
 ```
 
-├── make_figures.py                     # 图表生成脚本（基于真实训练日志）
+├── make_figures.py                     # 图表生成脚本
 └── figures/                            # 复现实验图表
     ├── fig1_training_curve.png        # NDCG@10 训练曲线
     ├── fig2_speed_comparison.png      # 训练效率对比
