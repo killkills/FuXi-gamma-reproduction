@@ -23,8 +23,7 @@
 ## 目录结构
 
 ```
-├── 课程报告_FuXi-gamma复现.md          # 中文课程报告（含图表）
-├── REPRODUCTION_REPORT.md              # 英文技术报告
+
 ├── make_figures.py                     # 图表生成脚本（基于真实训练日志）
 └── figures/                            # 复现实验图表
     ├── fig1_training_curve.png        # NDCG@10 训练曲线
